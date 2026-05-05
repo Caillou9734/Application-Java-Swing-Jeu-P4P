@@ -1,0 +1,13 @@
+# Fichiers compilés
+*.class
+bin/
+out/
+target/
+
+# Fichiers de configuration des éditeurs (IDE)
+.idea/
+.vscode/
+*.iml
+.settings/
+.classpath
+.project
